@@ -1,16 +1,34 @@
-## Hi there 👋
+# Привет! Я Татьяна Редько 👋
 
-<!--
-**redkotanya2005-ai/redkotanya2005-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студентка 4 курса БелГУТа (специальность: «Информационные системы и технологии»). 
+Ищу распределение на позицию инженера-программиста. Быстро обучаюсь, люблю разбираться в сложных задачах и писать чистый код.
 
-Here are some ideas to get you started:
+## 🛠 Мой стек технологий
+* **Языки:** C, C++, C#, Java, Python, JavaScript, SQL.
+* **Технологии:** Spring Boot, Vue.js, React/Next.js, FastAPI, JavaFX, Docker, MySQL, Git.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📂 Мои ключевые проекты 
+
+### 1. Веб-сайт LEVEL (Frontend)
+Одностраничный сайт-визитка с элементами интерактива.
+* **Стек:** Next.js (React), CSS, GSAP, Lenis, Leaflet.
+* **Особенности:** Анимации при скролле, интерактивная карта, подбор тренировок. 
+* 👉 **[Ссылка на код сайта](https://github.com/redkotanya2005-ai/LEVEL-Website)**
+
+### 2. Система учёта личных финансов (Full-stack)
+Курсовой проект по дисциплине «Программирование сетевых приложений».
+* **Стек:** Java 17, Spring Boot, Spring Data JPA, Hibernate, MySQL, Flyway, Vue.js 3.
+* **Особенности:** REST API, миграции БД, разделение на слои (Controllers, Services, Repositories), SPA-клиент.
+
+### 3. Автоматизированная система учета поступлений (Backend/Desktop)
+Курсовой проект по ООП.
+* **Стек:** Java, JavaFX, JDBC, SQL.
+* **Особенности:** Проектирование архитектуры (UML), паттерны ООП, работа с БД, графический интерфейс.
+
+---
+
+📫 **Как со мной связаться:**
+* Email: redkotanya2005@gmail.com
+* Телефон: +375 (44) 596-21-76
